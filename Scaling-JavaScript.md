@@ -1,0 +1,1 @@
+# Highlights JavaScript practices to scale your application
