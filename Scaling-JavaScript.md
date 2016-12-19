@@ -1,1 +1,1 @@
-# Highlights JavaScript practices to scale your application
+# JavaScript practices to scale your application
